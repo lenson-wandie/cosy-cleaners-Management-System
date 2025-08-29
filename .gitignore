@@ -1,0 +1,7 @@
+Builds
+#env-Secrets
+Backend/.env
+
+node_modules
+
+logs
